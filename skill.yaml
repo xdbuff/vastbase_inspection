@@ -1,0 +1,5 @@
+name: vastbase_inspection
+description: Vastbase数据库智能巡检（支持自然语言参数解析）
+version: 2.0.0
+author: zhangtq
+entry: run.sh
